@@ -1,0 +1,18 @@
+{
+  "project": "A2",
+  "repos": [
+    {
+      "name": "ALNS",
+      "url": "https://github.com/N-Wouda/ALNS.git",
+      "commit": "5ef1fd1171e6be49c947cd3e56e485509b9c1d64",
+      "required": true
+    },
+    {
+      "name": "rl4co",
+      "url": "https://github.com/ai4co/rl4co.git",
+      "commit": "dbd18e7a06ef9c8e35f54ab93adf6136ceeffad0",
+      "required": false
+    }
+  ],
+  "files": []
+}
