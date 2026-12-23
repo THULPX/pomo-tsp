@@ -4,7 +4,7 @@
 
 **平均搜索耗时从 18.84 降至 0.41 毫秒**。计时只覆盖预热后的逐例搜索，不含神经网络解码和首次编译。提速来自算法和编译方式两方面。
 
-[演示文稿](ppt/CV-A2_RL4CO.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
+[演示文稿](ppt/pomo-tsp.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
 
 ## 方法
 
